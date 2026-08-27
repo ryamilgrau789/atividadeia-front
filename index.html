@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat IA - AtividadeIA</title>
+    <link rel="stylesheet" href="atividadeia.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Chat IA Rápido</h2>
+            <button class="btn-new-chat" onclick="clearChat()">Nova Conversa</button>
+        </div>
+        
+        <div id="chat-box" class="chat-box"></div>
+        
+        <div class="input-container">
+            <input type="text" id="user-input" placeholder="Digite sua mensagem..." onkeydown="handleKeyPress(event)" />
+            <button id="send-btn" onclick="sendMessage()">Enviar</button>
+        </div>
+    </div>
+
+    <script src="atividadeia.js"></script>
+</body>
+</html>
